@@ -1,6 +1,6 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kingstondoesit&label=Profile%20views&color=0e75b6&style=flat" alt="kingstondoesit" /> </p>
 
-- 👋 Hi! I’m **Kingston**. I'm a Technical documentation enjoyer, Web Developer, and AI tool reviewer... Happy to connect!
+- 👋 Hi! I’m **Kingston**. I'm a Technical Documentation enjoyer building handy stuff for fun, out of curiosity and sometimes necessity... Happy to connect!
 
 - ⚒ Currently helping build [0.email](https://www.0.email/contributors)
   
