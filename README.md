@@ -1,21 +1,8 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kingstondoesit&label=Profile%20views&color=0e75b6&style=flat" alt="kingstondoesit" /> </p>
 
-- 👋 Hi! I’m **Kingston**. I'm a Technical Documentation enjoyer building handy stuff for fun, out of curiosity and sometimes necessity... Happy to connect!
-
-- ⚒ Currently helping build [0.email](https://www.0.email/contributors)
-  
-- 📫 Write anything dev-related to me on [X (formerly known as Twitter)](https://x.com/kingstondoesit) or kingstondoesitall@gmail.com
-
-<!---
-- ⚡ Fun fact: I make music and play the piano for fun.  
-- 📙 Background: Holds distinction in Engineering, Fortified in mathematics, physics, and statics.
----> 
----
-
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://www.javascript.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
 <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/> </a> 
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
 
