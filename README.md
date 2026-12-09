@@ -1,4 +1,39 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kingstondoesit&label=Profile%20views&color=0e75b6&style=flat" alt="kingstondoesit" /> </p>
+<picture>
+    <img src="https://kingstondoesit.github.io/kingstondoesit/neofetch.svg" alt="Kingstondoesit's GitHub profile stats" />
+</picture>
+
+<!---
+## Generate the profile SVG
+
+This repository includes the same SVG profile generator and scheduled GitHub Pages deployment as the parent project. The generator gets the GitHub identity from `GH_API_TOKEN`, so use a token belonging to `kingstondoesit`.
+
+### Run locally
+
+Use Node.js 20 or newer. In PowerShell, from this directory:
+
+```powershell
+Copy-Item .env.example .env
+npm install
+npm run build
+```
+
+Fill in the values in `.env` first. The generated file will be `output/neofetch.svg`. Do not commit `.env`.
+
+### Configure GitHub Actions
+
+Add these repository secrets under **Settings → Secrets and variables → Actions**:
+
+| Secret | Where to get it |
+| --- | --- |
+| `API_LEAGUE_KEY` | Create an account at [API League](https://apileague.com/) and copy an API key from its dashboard. The generator uses its image-to-ASCII endpoint. |
+| `GH_API_TOKEN` | For `kingstondoesit`, create a classic token at GitHub **Settings → Developer settings → Personal access tokens → Tokens (classic)**. Grant `read:user`; add `repo` if you want private-repository totals or private contribution data. |
+| `WAKATIME_API_KEY` | Copy the API key from [WakaTime account settings](https://wakatime.com/settings/account). It is used for total coding time, editors, and languages. |
+
+Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow refreshes and deploys the SVG every 12 hours and can also be started manually from the Actions tab.
+
+The workflow is at this repository's root under `.github/workflows`; it will run when these files are pushed to `kingstondoesit/kingstondoesit`. It is independent of the parent `Judge-Paul` repository's workflow.
+
+`STREAK_SVG_PATH` is set by the workflow and does not need to be a secret. For a local build it is optional; without it, the generator fetches streak data directly. The OS, frameworks, role, and status shown in the SVG are static profile text in `generate-svg.js` and can be edited there.
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> <a href="https://www.javascript.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
@@ -6,9 +41,7 @@
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
 
----
 
-<!---
 <p><img align="left" src="https://github-readme-stats.vercel.app/api?username=kingstondoesit&show_icons=true&theme=react" alt="kingstondoesit" /></p>
 ---> 
 
