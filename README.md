@@ -27,7 +27,7 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 | --- | --- |
 | `API_LEAGUE_KEY` | Create an account at [API League](https://apileague.com/) and copy an API key from its dashboard. The generator uses its image-to-ASCII endpoint. |
 | `GH_API_TOKEN` | For `kingstondoesit`, create a classic token at GitHub **Settings → Developer settings → Personal access tokens → Tokens (classic)**. Grant `read:user`; add `repo` if you want private-repository totals or private contribution data. |
-| `WAKATIME_API_KEY` | Copy the API key from [WakaTime account settings](https://wakatime.com/settings/account). It is used for total coding time, editors, and languages. |
+| `WAKATIME_API_KEY` | Use the OAuth token shown at [WakaTime OAuth](https://wakatime.com/oauth), not the API key in account settings. That token already grants access to total coding time, editors, and languages; no extra scopes need configuring. |
 
 Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow refreshes and deploys the SVG every 12 hours and can also be started manually from the Actions tab.
 

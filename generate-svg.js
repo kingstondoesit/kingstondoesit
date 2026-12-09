@@ -124,7 +124,19 @@ async function getMostUsed() {
 		}
 
 		const responseData = await res.json();
-		const message = responseData?.data?.message ?? responseData?.message;
+		const errorsMessage = Array.isArray(responseData?.errors)
+			? responseData.errors
+					.map((error) => error?.message)
+					.filter(Boolean)
+					.join("; ")
+			: undefined;
+		const message = [
+			responseData?.data?.message,
+			responseData?.message,
+			responseData?.error?.message,
+			typeof responseData?.error === "string" ? responseData.error : undefined,
+			errorsMessage,
+		].find((candidate) => typeof candidate === "string");
 		const isCalculating = message?.includes(calculatingStatsMessage);
 
 		if (isCalculating && attempt === maxAttempts) {
@@ -144,8 +156,20 @@ async function getMostUsed() {
 			break;
 		}
 
+		const responseKeys =
+			responseData && typeof responseData === "object"
+				? Object.keys(responseData).join(", ") || "none"
+				: typeof responseData;
+		const dataKeys =
+			stats && typeof stats === "object"
+				? Object.keys(stats).join(", ") || "none"
+				: typeof stats;
 		throw new Error(
-			`Unexpected WakaTime stats response${message ? `: ${message}` : ""}`,
+			`Unexpected WakaTime stats response${
+				message
+					? `: ${message}`
+					: ` (response keys: ${responseKeys}; data keys: ${dataKeys}; status: ${stats?.status ?? "unknown"}; percent_calculated: ${stats?.percent_calculated ?? "unknown"}; is_up_to_date: ${stats?.is_up_to_date ?? "unknown"}; is_already_updating: ${stats?.is_already_updating ?? "unknown"}; is_stuck: ${stats?.is_stuck ?? "unknown"}; editor_usage_visible: ${stats?.is_editor_usage_visible ?? "unknown"}; language_usage_visible: ${stats?.is_language_usage_visible ?? "unknown"})`
+			}`,
 		);
 	}
 
