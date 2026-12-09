@@ -224,11 +224,11 @@ async function getUserData() {
 		sections: [
 			{
 				items: [
-					{ label: "OS", value: "Windows 10, Linux Mint, Arch Linux" },
+					{ label: "OS", value: "Windows 10, Ubuntu Linux" },
 					{ label: "Wakatime", value: totalTime },
 					{ label: "IDE", value: mostUsedIDEs },
 					{ label: "Languages", value: mostUsedLanguages },
-					{ label: "Frameworks", value: "React, Next.js, Express" },
+					{ label: "Frameworks", value: "React, Next.js, Just" },
 				],
 			},
 			{
