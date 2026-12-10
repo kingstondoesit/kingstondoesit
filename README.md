@@ -31,7 +31,7 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 
 Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow refreshes and deploys the SVG every 12 hours and can also be started manually from the Actions tab.
 
-The workflow is at this repository's root under `.github/workflows`; it will run when these files are pushed to `kingstondoesit/kingstondoesit`. It is independent of the parent `Judge-Paul` repository's workflow.
+The workflow is at this repository's root under `.github/workflows`. It runs on a 12-hour schedule or when started manually from the Actions tab; it does not currently run on pushes. It is independent of the parent `Judge-Paul` repository's workflow.
 
 `STREAK_SVG_PATH` is set by the workflow and does not need to be a secret. For a local build it is optional; without it, the generator fetches streak data directly. The OS, frameworks, role, and status shown in the SVG are static profile text in `generate-svg.js` and can be edited there.
 
