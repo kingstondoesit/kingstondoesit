@@ -236,7 +236,10 @@ async function getUserData() {
 				items: [
 					{ label: "Role", value: "CVE, Software, Researcher" },
 					{ label: "Status", value: "Adventurous" },
-					{ label: "Twitter", value: `@${data?.twitter_username}` },
+          { label: "Twitter", value: `@${data?.twitter_username}` },
+          {
+            label: "Email", value:
+					data?.email || "Not Publicly Available",},
 					{ label: "Portfolio", value: data?.blog },
 				],
 			},
